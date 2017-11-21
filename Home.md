@@ -5,4 +5,3 @@
 
 
   [1]: ./images/UCOS%E6%9E%B6%E6%9E%84%E5%9B%BE.png "UCOS架构图"
-[Home](http://img05.tooopen.com/images/20140328/sy_57865838889.jpg)
